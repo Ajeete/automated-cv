@@ -22,22 +22,16 @@ Key areas of expertise:
 
 ## Download Resume
 
-The latest generated resume can be downloaded from:
+Once GitHub Actions has completed successfully, the latest PDF will be available from:
 
-- GitHub Actions Artifacts
-- GitHub Releases
+- Releases section
+- GitHub Pages (if enabled)
 
-Repository:
+Expected GitHub Pages URL:
 
-https://github.com/Ajeete/automated-cv
-
-Actions:
-
-https://github.com/Ajeete/automated-cv/actions
-
-Releases:
-
-https://github.com/Ajeete/automated-cv/releases
+```text
+https://ajeete.github.io/automated-cv/resume.pdf
+```
 
 ## Technologies Used
 
@@ -49,17 +43,13 @@ https://github.com/Ajeete/automated-cv/releases
 
 ## Repository Purpose
 
-This repository demonstrates:
+This repository was created as part of a Git and version control assessment and demonstrates:
 
-- Git and GitHub workflow
-- Branching and version control
-- LaTeX-based resume generation
-- Automated CI/CD pipelines
-- GitHub Actions integration
-
-## Professional Profile
-
-A results-driven data and analytics leader with expertise in Data Engineering, Data Architecture, Cloud Data Platforms, Business Intelligence and Regulatory Reporting. Experienced across Santander UK, Nationwide, OneSavings Bank, Lloyds Banking Group and Diligenta.
+- Repository management
+- Git branching and commits
+- Source control best practices
+- Automated document generation
+- CI/CD workflows
 
 ## Credits
 
@@ -70,5 +60,4 @@ Built using:
 - LaTeX
 
 Original template:
-
 https://github.com/posquit0/Awesome-CV
