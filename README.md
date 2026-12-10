@@ -22,15 +22,7 @@ Key areas of expertise:
 
 ## Download Resume
 
-Once GitHub Actions has completed successfully, the latest PDF will be available from:
-
-- Releases section
-- GitHub Pages (if enabled)
-
-Expected GitHub Pages URL:
-
-```text
-https://ajeete.github.io/automated-cv/resume.pdf
+## Download: [resume.pdf](https://ajeete.github.io/automated-cv/resume.pdf)
 ```
 
 ## Technologies Used
