@@ -1,7 +1,7 @@
 %!TEX encoding = UTF-8 Unicode
 % Awesome CV LaTeX Template for CV/Resume
 %
-% This template has been downloaded from:
+% Template Source:
 % https://github.com/posquit0/Awesome-CV
 %
 % Author:
@@ -11,20 +11,27 @@
 % Edited by:
 % Kirin Hou
 %
-% Template license:
-% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
-%
+% Template License:
+% CC BY-SA 4.0
+% https://creativecommons.org/licenses/by-sa/4.0/
 
 %-------------------------------------------------------------------------------
 % CONFIGURATIONS
 %-------------------------------------------------------------------------------
-% A4 paper size by default, use 'letterpaper' for US letter
+
+% A4 paper size by default
 % !TEX program = lualatex
 
-\documentclass[11pt, a4paper]{awesome-cv}
+\documentclass[11pt,a4paper]{awesome-cv}
 
-% Configure page margins with geometry
-\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+% Configure page margins
+\geometry{
+  left=1.4cm,
+  top=.8cm,
+  right=1.4cm,
+  bottom=1.8cm,
+  footskip=.5cm
+}
 
 % Publications list uses \nobibliography from bibentry
 \usepackage[numbers]{natbib}
@@ -33,70 +40,80 @@
 % Specify the location of the included fonts
 \fontdir[fonts/]
 
-% Color for highlights
-% Awesome Colors: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange
-%                 awesome-nephritis, awesome-concrete, awesome-darknight
-\colorlet{awesome}{awesome-skyblue}
-% Uncomment if you would like to specify your own color
-% \definecolor{awesome}{HTML}{CA63A8}
+%-------------------------------------------------------------------------------
+% COLORS
+%-------------------------------------------------------------------------------
 
-% Colors for text
-% Uncomment if you would like to specify your own color
+\colorlet{awesome}{awesome-skyblue}
+
+% Uncomment if you would like custom colors
 % \definecolor{darktext}{HTML}{414141}
 % \definecolor{text}{HTML}{333333}
 % \definecolor{graytext}{HTML}{5D5D5D}
 % \definecolor{lighttext}{HTML}{999999}
-% \definecolor{futurepurple}{HTML}{8a00c2}
-\definecolor{futurepurple}{HTML}{ba68c8}
-% \definecolor{futuregreen}{HTML}{66bb6a}
 
-% Set false if you don't want to highlight section with awesome color
+\definecolor{futurepurple}{HTML}{ba68c8}
+
+% Highlight section titles
 \setbool{acvSectionColorHighlight}{false}
 
-% If you would like to change the social information separator from a pipe (|) to something else
+% Header separator
 \renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
 
 %-------------------------------------------------------------------------------
-%  PERSONAL INFORMATION
-%  Comment any of the lines below if they are not required
+% PERSONAL INFORMATION
 %-------------------------------------------------------------------------------
-% Available options: circle|rectangle,edge/noedge,left/right
-% \photo[rectangle,edge,right]{./examples/profile}
-\name{Dr Pezhman}{Zarabadi}
-\position{Chief Data Engineer}
-\email{pezhman.zarabadipoor@fortescue.com}
-\linkedin{pezh-zarabadi}
-\github{ezpzbz}
-% \homepage{https://ezpzbz.github.io/automated-resume-build/resume.pdf}
-\location{Oxford, UK}
+
+\name{Ajeet}{Kumar}
+
+\position{
+Senior Data Engineer \textbar\ 
+Senior Data Analyst \textbar\ 
+Data Manager
+}
+
+\email{ajeete@me.com}
+
+\linkedin{ajeet-kumar-57aa2b5}
+
+\github{Ajeete}
+
+\homepage{https://ajeete.github.io/automated-cv/resume.pdf}
+
+\location{Peterborough, UK}
+
 %-------------------------------------------------------------------------------
 
 \begin{document}
 
-% Print the header with above personal information
-% Give optional argument to change alignment(C: center, L: left, R: right)
+% Header
 \makecvheader[C]
 
-% Print the footer with 3 arguments(<left>, <center>, <right>)
-% Leave any of these blank if they are not needed
+% Footer
 \makecvfooter
 {\today}
-{Up-to-date version at \upshape\color{text}\url{https://ezpzbz.github.io/automated-cv/resume.pdf}}
+{Up-to-date version at \upshape\color{text}\url{https://ajeete.github.io/automated-cv/resume.pdf}}
 {\thepage}
 
 %-------------------------------------------------------------------------------
-%  CV/RESUME CONTENT
-%  Each section is imported separately, open each file in turn to modify content
+% CV CONTENT
 %-------------------------------------------------------------------------------
+
 \input{sections/summary.tex}
+
 \input{sections/experience-cde.tex}
+
 \medskip
 \vspace{1em}
+
 \input{sections/education.tex}
+
 \vspace{-1em}
-\input{sections/skills-pezh.tex}
-\input{sections/tech.tex}
+
+\input{sections/skills.tex}
+
 \medskip
 
 %-------------------------------------------------------------------------------
+
 \end{document}
