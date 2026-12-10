@@ -19,12 +19,11 @@
 % CONFIGURATIONS
 %-------------------------------------------------------------------------------
 
-% A4 paper size by default
 % !TEX program = lualatex
 
 \documentclass[11pt,a4paper]{awesome-cv}
 
-% Configure page margins
+% Page margins
 \geometry{
   left=1.4cm,
   top=.8cm,
@@ -33,11 +32,11 @@
   footskip=.5cm
 }
 
-% Publications list uses \nobibliography from bibentry
+% Packages
 \usepackage[numbers]{natbib}
 \usepackage{bibentry}
 
-% Specify the location of the included fonts
+% Fonts
 \fontdir[fonts/]
 
 %-------------------------------------------------------------------------------
@@ -46,18 +45,10 @@
 
 \colorlet{awesome}{awesome-skyblue}
 
-% Uncomment if you would like custom colors
-% \definecolor{darktext}{HTML}{414141}
-% \definecolor{text}{HTML}{333333}
-% \definecolor{graytext}{HTML}{5D5D5D}
-% \definecolor{lighttext}{HTML}{999999}
-
 \definecolor{futurepurple}{HTML}{ba68c8}
 
-% Highlight section titles
 \setbool{acvSectionColorHighlight}{false}
 
-% Header separator
 \renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
 
 %-------------------------------------------------------------------------------
@@ -67,8 +58,8 @@
 \name{Ajeet}{Kumar}
 
 \position{
-Senior Data Engineer \textbar\ 
-Senior Data Analyst \textbar\ 
+Senior Data Engineer \textbar\
+Senior Data Analyst \textbar\
 Data Manager
 }
 
@@ -78,7 +69,8 @@ Data Manager
 
 \github{Ajeete}
 
-\homepage{https://ajeete.github.io/automated-cv/resume.pdf}
+% Optional - comment this if it causes header overflow
+% \homepage{ajeete.github.io/automated-cv/resume.pdf}
 
 \location{Peterborough, UK}
 
@@ -92,11 +84,11 @@ Data Manager
 % Footer
 \makecvfooter
 {\today}
-{Up-to-date version at \upshape\color{text}\url{https://ajeete.github.io/automated-cv/resume.pdf}}
+{}
 {\thepage}
 
 %-------------------------------------------------------------------------------
-% CV CONTENT
+% RESUME CONTENT
 %-------------------------------------------------------------------------------
 
 \input{sections/summary.tex}
@@ -104,15 +96,12 @@ Data Manager
 \input{sections/experience-cde.tex}
 
 \medskip
-\vspace{1em}
 
 \input{sections/education.tex}
 
-\vspace{-1em}
+\medskip
 
 \input{sections/skills.tex}
-
-\medskip
 
 %-------------------------------------------------------------------------------
 
