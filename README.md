@@ -1,69 +1,63 @@
-# Pezh Zarabadi's resume
+# Ajeet Kumar's Resume
 
-[![Release](https://img.shields.io/github/release/ezpzbz/automated-cv.svg?style=flat)](https://github.com/ezpzbz/automated-cv/releases/latest)
-[![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat)](./LICENSE)
-[![Build status](https://img.shields.io/github/actions/workflow/status/ezpzbz/automated-cv/general.yaml?style=flat)](https://github.com/ezpzbz/automated-cv/actions?query=workflow%3Ageneral)
-[![semantic-release](https://img.shields.io/badge/%20%20%F0%9F%93%A6%F0%9F%9A%80-semantic--release-e10079.svg?style=flat)](https://github.com/semantic-release/semantic-release)
+This repository contains my professional resume written in LaTeX using the Awesome-CV template and automated through GitHub Actions.
 
-My resume written in LaTeX based on [Awesome-CV](https://github.com/posquit0/Awesome-CV) with complete CI/CD pipline. Fully automated testing, building & release process is powered by GitHub Actions & [semantic-release](https://github.com/semantic-release/semantic-release). The output pdf can be found in the [releases section](https://github.com/ezpzbz/automated-cv/releases/latest).
+## About Me
 
-## Download: [resume.pdf](https://ezpzbz.github.io/automated-cv/resume.pdf)
+Senior Data Engineering, Analytics and Delivery professional with over 20 years of experience across Banking and Financial Services.
 
-If GitHub Pages is enabled for this repo, a preview will also be available at `https://<username>.github.io/automated-cv/resume.pdf`. For example, you can find preview [here](https://ezpzbz.github.io/automated-cv/resume.pdf)
+Key areas of expertise:
 
-## Hiring Use (Fork + Submit)
+- Data Engineering
+- Data Architecture
+- Analytics and Reporting
+- SQL, Python and SAS
+- Power BI
+- Azure Data Platform
+- Databricks
+- Snowflake
+- Regulatory Reporting
+- Stakeholder Management
+- Team Leadership
 
-If you are applying and were asked to use this repo:
+## Download Resume
 
-1. Fork this repository to your GitHub account.
-2. Update the resume content in `src/sections/` (start with `src/sections/summary.tex` and `src/sections/experience-cde.tex`).
-3. Build the PDF locally with `make build` (or via GitHub Actions).
-4. Commit and push your changes to your fork.
-5. Send me the link to your fork (and, if possible, the `resume.pdf` in the latest release or GitHub Pages).
+Once GitHub Actions has completed successfully, the latest PDF will be available from:
 
-## Local Development
+- Releases section
+- GitHub Pages (if enabled)
 
-### Setup
+Expected GitHub Pages URL:
 
-The following tools are recommended for local work:
-
-- `git`: `>=2`
-- Build: TeX Live with `latexmk` (LuaLaTeX) **or** Docker (`>=18.09`) for a containerized build
-- Tests: Node.js `>=16` to install and run Prettier locally
-- `make` (standard on macOS/Linux)
-
-First clone the repository:
-
-```shell
-git clone git@github.com:ezpzbz/automated-cv.git
+```text
+https://ajeete.github.io/automated-cv/resume.pdf
 ```
 
-To work from your fork:
+## Technologies Used
 
-```shell
-git clone git@github.com:<your-username>/automated-cv.git
-```
+- LaTeX
+- Awesome-CV
+- GitHub Actions
+- Docker
+- Semantic Release
 
-Install local dev tools (Prettier):
+## Repository Purpose
 
-```shell
-npm install
-```
+This repository was created as part of a Git and version control assessment and demonstrates:
 
-### Test & Build Locally
-
-- format (write): `npm run format`
-- format (check): `npm run format:check`
-- test: `make test` (runs Prettier; set `RUN_SUPER_LINTER=1` to run super-linter via Docker)
-- build: `make build` (uses local `latexmk` when available, otherwise Docker)
-- build a variant: `make build RESUME_TEX=src/resume_industry.tex` (outputs `resume_industry.pdf`)
-- run test & build: `make all`
+- Repository management
+- Git branching and commits
+- Source control best practices
+- Automated document generation
+- CI/CD workflows
 
 ## Credits
 
-The list of some third party components used in this project, with due credits to their authors and license terms. More details can be found in their README documentations.
+Built using:
 
-- [posquit0/Awesome-CV](https://github.com/posquit0/Awesome-CV)
-- [xu-cheng/latex-action](https://github.com/xu-cheng/latex-action)
+- Awesome-CV
+- GitHub Actions
+- LaTeX
 
-Forked from `https://github.com/kirintwn/resume`.
+Original template:
+https://github.com/posquit0/Awesome-CV
